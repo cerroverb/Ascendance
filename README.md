@@ -36,6 +36,10 @@ Alternatively, Disable the mod from *Script Generated UI → Ascendance* in the 
 Boost has no manual off in the beta: it ends when its timer runs out.  
 These buttons can be re-mapped from the REFramework menu: *Script Generated UI → Ascendance*.
 
+## Standalone Great Sword Boost
+
+[Great Sword Boost](https://github.com/cerroverb/GreatSwordBoost) is a separate MIT-licensed project that brings the great sword's Boost Bracer moves, gauge and effects to the base game on its own. It is an alternative for players who only want the great sword content and is not part of or required for Ascendance Backport.
+
 ## License
 
 Public domain.
