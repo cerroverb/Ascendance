@@ -161,8 +161,10 @@ function boost_moves.stance_input(p, host, dt, cancel, flags)
         return wp03.start(p, "finish", p.motion_id, FROM_STANCE)
     end
 
-    -- the stick steers the dash and turns the standing hunter
-    kit.steer(p, STANCE_TURN * dt)
+    -- the stick steers the dash
+    if ours and (p.motion_id == 10 or p.motion_id == 11) then
+        kit.steer(p, STANCE_TURN * dt)
+    end
 
     -- releasing the stick stops the dash for good
     if ours and (p.motion_id == 11 or (p.motion_id == 10 and kit.in_window(flags, "ActionFlag1", frame)))
