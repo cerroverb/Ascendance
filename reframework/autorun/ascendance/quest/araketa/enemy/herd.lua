@@ -797,6 +797,7 @@ function herd.release(state)
 end
 
 local routeFrames = {}
+local routeHolders = {}
 
 local function float(v)
     return (string.unpack("<f", string.pack("<f", v)))
@@ -868,6 +869,18 @@ end
 
 -- Base 0x6727027 drops the holder before calling getRoute. Keep it scoped to this native invocation.
 local function hookRoutes()
+    -- Base 0x67251f5 leaves the holder slot unset when it calls makeAreaMoveRouteDetail.
+    sdk.hook(method(common.makeRoute), function(args)
+        local saved = thread.get_hook_storage()
+        saved.ctx = sdk.to_int64(args[1])
+        saved.previous = routeHolders[saved.ctx]
+        routeHolders[saved.ctx] = sdk.to_managed_object(args[3])
+    end, function(value)
+        local saved = thread.get_hook_storage()
+        routeHolders[saved.ctx] = saved.previous
+        return value
+    end)
+
     sdk.hook(method(common.routeDetail), function(args)
         local state = active[sdk.to_int64(args[5]) & 0xffffffff]
         local ctx = sdk.to_int64(args[1])
@@ -883,7 +896,7 @@ local function hookRoutes()
             state.depth = state.depth + 1
             saved.state = state
 
-            local ok, pos = pcall(routeOrigin, state, sdk.to_managed_object(args[8]))
+            local ok, pos = pcall(routeOrigin, state, routeHolders[ctx])
             if ok then
                 saved.pos = pos
             else
