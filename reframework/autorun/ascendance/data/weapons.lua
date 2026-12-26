@@ -44,6 +44,7 @@ return {
   {
     type = "HAMMER",
     model = 112,
+    gimmick = 1,
     name = {
       [0] = "アラケトモラトク",
       [1] = "Araketa Molot",

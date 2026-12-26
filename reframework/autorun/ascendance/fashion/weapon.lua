@@ -30,6 +30,7 @@ local API = core.api {
     stamp = { "app.IconUtil", "setAddPartsType(via.gui.Panel, app.IconDef.AddIcon)" },
     context = { "app.cPlayerContextHolder", "get_Hunter()" },
     created = { "app.cHunterContext", "get_CreateInfo()" },
+    handling = { "app.HunterCharacter", "get_WeaponHandling()" },
 }
 
 local utility = sdk.find_type_definition("app.WeaponUtil")
@@ -399,6 +400,15 @@ local function voiced(state)
     end
 end
 
+-- Wp04Def.getGimmickMotType only knows base game models, so the handling keeps the carrier's gimmick motion type.
+local function gimmick()
+    local hunter = f.hunter()
+    local row = hunter and chosen(slots[1], current_type(slots[1]))
+    if row and row.gimmick then
+        hunter:call(API.handling):set_field("_WpGimmickMotType", row.gimmick)
+    end
+end
+
 local function swap()
     local slot = f.active() and f.slot()
     local profile = slot and f.profile(slot)
@@ -422,7 +432,10 @@ return function(fashion)
         catalog_list(row.kind)
     end
 
-    f.update_weapons = update
+    f.update_weapons = function()
+        update()
+        gimmick()
+    end
 
     f.refresh_weapons = function()
         pending = pending or wearing(f.profile())
