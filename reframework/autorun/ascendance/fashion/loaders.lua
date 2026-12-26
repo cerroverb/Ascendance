@@ -495,6 +495,7 @@ return function(fashion)
     f, eq = fashion, fashion.equipment
     eq.displayed = displayed
     f.queue_layers, f.update_layers, f.refresh_armor = queue, update, refresh
+    f.player, f.reload = player, reload
     f.hook({ "app.cPlayerManageControl", "checkNeedReload(app.cHunterCreateInfo)" }, check, after_check)
     f.hook({ "app.cHunterLoader", "prefabStandby(app.cHunterCreateInfo, app.cHunterCreateInfo)" }, before_load, after_load)
     f.hook({ "app.EventModelSetupper", "setupModelPartsPlayer()" }, before_title, after_load)

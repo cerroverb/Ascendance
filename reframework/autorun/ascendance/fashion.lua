@@ -129,6 +129,10 @@ function fashion.refresh()
     if fashion.refresh_armor then
         core.guard("layered armor", fashion.refresh_armor, hunter)
     end
+
+    if fashion.refresh_weapons then
+        core.guard("layered weapon", fashion.refresh_weapons)
+    end
 end
 
 function fashion.update()
@@ -161,6 +165,10 @@ function fashion.update()
     if fashion.update_layers then
         fashion.update_layers()
     end
+
+    if fashion.update_weapons then
+        fashion.update_weapons()
+    end
 end
 
 function fashion.reset()
@@ -185,6 +193,7 @@ function fashion.install()
     require("ascendance.fashion.equipment")(fashion)
     require("ascendance.fashion.loaders")(fashion)
     require("ascendance.fashion.armor")(fashion)
+    require("ascendance.fashion.weapon")(fashion)
 
     re.on_script_reset(function()
         core.guard("fashion reset", fashion.reset)

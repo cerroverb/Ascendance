@@ -20,6 +20,10 @@
   natives/STM/Art/106/mesh/props/gm507/gm507_000/11_gm507_000_01.mesh.241111606
   natives/STM/Art/106/mesh/props/gm507/gm507_000/11_gm507_000_02.mesh.241111606
   natives/STM/Art/106/mesh/stage/st105/11_emitflower_00.mdf2.45
+  natives/STM/Art/Library/MaterialLibrary/Textures/Capcom/Surface/02_Detail/CC_Detail_CreatureSkin_01/Detail_CreatureSkin_01_ALBD.tex.241106027
+  natives/STM/Art/Library/MaterialLibrary/Textures/Capcom/Surface/02_Detail/CC_Detail_CreatureSkin_01/Detail_CreatureSkin_01_NRRH.tex.241106027
+  natives/STM/Art/Library/MaterialLibrary/Textures/Megascans/Surface/02_Detail/rock_jagged_rmtlkfp0/MS_rmtlkfp_ALBD.tex.241106027
+  natives/STM/Art/Library/MaterialLibrary/Textures/Megascans/Surface/02_Detail/rock_jagged_rmtlkfp0/MS_rmtlkfp_NRRH.tex.241106027
   natives/STM/Art/Model/Character/ch00/607/0000/ch00_607_0000.mdf2.45
   natives/STM/Art/Model/Character/ch00/607/0000/ch00_607_0000.mesh.241111606
   natives/STM/Art/Model/Character/ch00/607/0000/fc607_0000_jc.jcns.102
@@ -3218,6 +3222,85 @@
   natives/STM/Art/Model/Character/ch91/167/0000/ch91_167_0000.mesh.241111606
   natives/STM/Art/Model/Character/ch91/167/0000/ch91_167_0000_common_mbsi.user.3
   natives/STM/Art/Model/Character/ch91/167/0000/ch91_167_0000_common_mmi.user.3
+  natives/STM/Art/Model/Item/it01/00/0114/it0100_0114_0.mdf2.45
+  natives/STM/Art/Model/Item/it01/00/0114/it0100_0114_0.mesh.241111606
+  natives/STM/Art/Model/Item/it01/00/0114/it0100_0114_1.mdf2.45
+  natives/STM/Art/Model/Item/it01/00/0114/it0100_0114_1.mesh.241111606
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_EMI.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_EMI.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/it0300_0115_0.mdf2.45
+  natives/STM/Art/Model/Item/it03/00/0115/it0300_0115_0.mesh.241111606
+  natives/STM/Art/Model/Item/it03/00/0115/it0300_0115_1.mdf2.45
+  natives/STM/Art/Model/Item/it03/00/0115/it0300_0115_1.mesh.241111606
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_EMI.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_VFX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it04/00/0112/it0400_0112_0.jcns.102
+  natives/STM/Art/Model/Item/it04/00/0112/it0400_0112_0.mdf2.45
+  natives/STM/Art/Model/Item/it04/00/0112/it0400_0112_0.mesh.241111606
+  natives/STM/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_ATOS.tex.241106027
+  natives/STM/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_flow_MSK3.tex.241106027
+  natives/STM/Art/Model/Item/it05/00/0114/it0500_0114_0.mdf2.45
+  natives/STM/Art/Model/Item/it05/00/0114/it0500_0114_0.mesh.241111606
+  natives/STM/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_EMI.tex.241106027
+  natives/STM/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it06/00/0113/it0600_0113_0.mdf2.45
+  natives/STM/Art/Model/Item/it06/00/0113/it0600_0113_0.mesh.241111606
+  natives/STM/Art/Model/Item/it06/00/0113/it0600_0113_1.mdf2.45
+  natives/STM/Art/Model/Item/it06/00/0113/it0600_0113_1.mesh.241111606
+  natives/STM/Art/Model/Item/it06/00/0113/textures/it0600_0113_0_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it06/00/0113/textures/it0600_0113_0_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it06/00/0113/textures/it0600_0113_0_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/it0900_0114_0.mdf2.45
+  natives/STM/Art/Model/Item/it09/00/0114/it0900_0114_0.mesh.241111606
+  natives/STM/Art/Model/Item/it09/00/0114/it0900_0114_1.mdf2.45
+  natives/STM/Art/Model/Item/it09/00/0114/it0900_0114_1.mesh.241111606
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_ATOS.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_VFX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_ATOS.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_VFX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_detail_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it10/00/0112/it1000_0112_0.mdf2.45
+  natives/STM/Art/Model/Item/it10/00/0112/it1000_0112_0.mesh.241111606
+  natives/STM/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_ALBD.tex.241106027
+  natives/STM/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_ATOS.tex.241106027
+  natives/STM/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_BAM.tex.241106027
+  natives/STM/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_FX_MSK4.tex.241106027
+  natives/STM/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_NRRO.tex.241106027
+  natives/STM/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_detail_MSK4.tex.241106027
   natives/STM/Art/Model/Item/it12/99/0011/it1299_0011_0.mdf2.45
   natives/STM/Art/Model/Item/it12/99/0011/it1299_0011_0.mesh.241111606
   natives/STM/Art/Model/Item/it12/99/0011/textures/it1299_0011_0_ALBD.tex.241106027
@@ -4294,6 +4377,7 @@
   natives/STM/Art/VFX/EffectEditor/Player/pl_cm/pl_gauntlet/11_pl_gauntlet_010.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Player/pl_cm/pl_gauntlet/11_pl_gauntlet_020.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Player/pl_cm/pl_ground/11_pl_thump_002.efx.5571972
+  natives/STM/Art/VFX/EffectEditor/Player/pl_cm/pl_skill/11_pl_skill_502.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Porter/pt_cm/11_pt_flydash_000.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Porter/pt_cm/11_pt_flyup_000.efx.5571972
 * natives/STM/Art/VFX/EffectEditor/Weapon/it00/11_it00_023.efx.5571972
@@ -4341,6 +4425,7 @@
   natives/STM/Art/VFX/EffectEditor/Weapon/it04/11_it04_500.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Weapon/it04/11_it04_501.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Weapon/it04/11_it04_502.efx.5571972
+  natives/STM/Art/VFX/EffectEditor/Weapon/it04/11_it04_906.efx.5571972
 * natives/STM/Art/VFX/EffectEditor/Weapon/it04/11_it04_parry.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Weapon/it05/11_it05_500.efx.5571972
   natives/STM/Art/VFX/EffectEditor/Weapon/it05/11_it05_501.efx.5571972
@@ -4760,6 +4845,7 @@
 * natives/STM/Art/VFX/EffectProvider/Weapon/it02/EPVR_it02.pfb.18
 * natives/STM/Art/VFX/EffectProvider/Weapon/it03/EPVR_it03.pfb.18
 * natives/STM/Art/VFX/EffectProvider/Weapon/it04/EPVR_it04.pfb.18
+  natives/STM/Art/VFX/EffectProvider/Weapon/it04/epvr_it04_0112_wep.pfb.18
 * natives/STM/Art/VFX/EffectProvider/Weapon/it05/EPVR_it05.pfb.18
 * natives/STM/Art/VFX/EffectProvider/Weapon/it06/EPVR_it06.pfb.18
 * natives/STM/Art/VFX/EffectProvider/Weapon/it07/EPVR_it07.pfb.18
@@ -6695,6 +6781,13 @@
   natives/STM/GameDesign/Ascendance/Fashion/PhysiqueCatalogue.user.3
   natives/STM/GameDesign/Ascendance/Fashion/PlayerArmorList.user.3
   natives/STM/GameDesign/Ascendance/Fashion/PlayerArmorVisualSetting.user.3
+  natives/STM/GameDesign/Ascendance/Fashion/Wp01List.user.3
+  natives/STM/GameDesign/Ascendance/Fashion/Wp03List.user.3
+  natives/STM/GameDesign/Ascendance/Fashion/Wp04List.user.3
+  natives/STM/GameDesign/Ascendance/Fashion/Wp05List.user.3
+  natives/STM/GameDesign/Ascendance/Fashion/Wp06List.user.3
+  natives/STM/GameDesign/Ascendance/Fashion/Wp09List.user.3
+  natives/STM/GameDesign/Ascendance/Fashion/Wp10List.user.3
   natives/STM/GameDesign/Equip/_Prefab/Armor/Female/003/010/003_010_avp.user.3
   natives/STM/GameDesign/Equip/_Prefab/Armor/Female/003/010/Arm/ch03_003_0101.pfb.18
   natives/STM/GameDesign/Equip/_Prefab/Armor/Female/003/010/Body/ch03_003_0102.pfb.18
@@ -6893,6 +6986,28 @@
   natives/STM/GameDesign/Equip/_Prefab/Hair/ch01_001_0535.pfb.18
   natives/STM/GameDesign/Equip/_Prefab/Hair/ch01_001_0536.pfb.18
   natives/STM/GameDesign/Equip/_Prefab/Hair/ch01_001_0537.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp01/00/0114/it0100_0114_0.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp01/00/0114/it0100_0114_0_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp01/00/0114/it0100_0114_1.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp01/00/0114/it0100_0114_1_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp03/00/0115/it0300_0115_0.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp03/00/0115/it0300_0115_0_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp03/00/0115/it0300_0115_1.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp03/00/0115/it0300_0115_1_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp04/00/0112/it0400_0112_0.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp04/00/0112/it0400_0112_0_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp05/00/0114/it0500_0114_0.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp05/00/0114/it0500_0114_0_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp06/00/0113/it0600_0113_0.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp06/00/0113/it0600_0113_0_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp06/00/0113/it0600_0113_1.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp06/00/0113/it0600_0113_1_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp09/00/0114/it0900_0114_0.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp09/00/0114/it0900_0114_0_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp09/00/0114/it0900_0114_1.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp09/00/0114/it0900_0114_1_wvp.user.3
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp10/00/0112/it1000_0112_0.pfb.18
+  natives/STM/GameDesign/Equip/_Prefab/Weapon/Wp10/00/0112/it1000_0112_0_wvp.user.3
   natives/STM/GameDesign/Otomo/_Prefab/Equip/100/OtomoBodyPartsEnableData_100.user.3
   natives/STM/GameDesign/Otomo/_Prefab/Equip/100/OtomoHeadPartsEnableData_100.user.3
   natives/STM/GameDesign/Otomo/_Prefab/Equip/100/ch05_100_0000.pfb.18
@@ -16086,6 +16201,8 @@
 * natives/STM/Motion/Player/WeaponGimmick/Wp00_08/Wp00_08Gimmick.motbank.4
 * natives/STM/Motion/Player/WeaponGimmick/Wp01_03/Wp01_03Gimmick.motbank.4
 * natives/STM/Motion/Player/WeaponGimmick/Wp04_02/wpg04_02/wpg04_02.motlist.992
+  natives/STM/Motion/Player/WeaponGimmick/Wp04_09/Wp04_09Gimmick.motbank.4
+  natives/STM/Motion/Player/WeaponGimmick/Wp04_09/wpg04_09/wpg04_09.motlist.992
 * natives/STM/Motion/Player/WeaponGimmick/Wp05/Wp05Gimmick.motbank.4
 * natives/STM/Motion/Player/WeaponGimmick/Wp05/Wp05Gimmick_mcb.user.3
 * natives/STM/Motion/Player/WeaponGimmick/Wp05/Wp05Gimmick_meb.user.3
@@ -16881,16 +16998,23 @@
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Gun/WpGun_Effect_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp00/Wp00_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp01/Wp01_2_00_00_m_BankListData.user.3
+  natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp01/it0100_0114_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp02/Wp02_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp03/Wp03_2_00_00_m_BankListData.user.3
+  natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp03/it0300_0115_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp04/Wp04_2_00_00_m_BankListData.user.3
+  natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp04/it0400_0112_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp05/Wp05_2_00_00_m_BankListData.user.3
+  natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp05/it0500_0114_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp06/Wp06_2_00_00_m_BankListData.user.3
+  natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp06/it0600_0113_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp07/Wp07_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp08/Wp08_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp09/Wp09_2_00_00_m_BankListData.user.3
+  natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp09/it0900_0114_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp10/Wp10_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp10/Wp10_Insect/Wp10_Insect_2_00_00_m_BankListData.user.3
+  natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp10/it1000_0112_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp11/Wp11_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp12/Wp12_2_00_00_m_BankListData.user.3
   natives/STM/Sound/UserData/12_Bank/2_00_00/Weapon/Wp13/Wp13_2_00_00_m_BankListData.user.3
@@ -16944,6 +17068,13 @@
   natives/STM/Sound/UserData/22_Switch/2_00_00/enemy/environmentcreature/em5229_materialid_switchappdata.user.3
   natives/STM/Sound/UserData/22_Switch/2_00_00/enemy/environmentcreature/em5230_materialid_switchappdata.user.3
   natives/STM/Sound/UserData/22_Switch/2_00_00/enemy/environmentcreature/em5231_materialid_switchappdata.user.3
+* natives/STM/Sound/UserData/22_Switch/Weapon/Wp01_SwitchListData.user.3
+* natives/STM/Sound/UserData/22_Switch/Weapon/Wp03_SwitchListData.user.3
+* natives/STM/Sound/UserData/22_Switch/Weapon/Wp04_SwitchListData.user.3
+* natives/STM/Sound/UserData/22_Switch/Weapon/Wp05_SwitchListData.user.3
+* natives/STM/Sound/UserData/22_Switch/Weapon/Wp06_SwitchListData.user.3
+* natives/STM/Sound/UserData/22_Switch/Weapon/Wp09_SwitchListData.user.3
+* natives/STM/Sound/UserData/22_Switch/Weapon/Wp10_SwitchListData.user.3
   natives/STM/Sound/UserData/31_automation/2_00_00/enemy/enemyboss/em0027/em0027_extrajointlistdata.user.3
   natives/STM/Sound/UserData/31_automation/2_00_00/enemy/enemyboss/em0027/em0027_jointangletriggerlistdata.user.3
   natives/STM/Sound/UserData/31_automation/2_00_00/enemy/enemyboss/em0027/em0027_jointcontacttriggerwithiklegspinedata.user.3
@@ -17067,6 +17198,7 @@
   natives/STM/Sound/Wwise/Wp00_Cmn_Effect_2_00_00.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp00_Cmn_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp01_Cmn.sbnk.1.x64
+* natives/STM/Sound/Wwise/Wp01_CmnSub.sbnk.1.x64
   natives/STM/Sound/Wwise/Wp01_Cmn_2_00_00_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp01_Cmn_Effect.sbnk.1.x64
   natives/STM/Sound/Wwise/Wp01_Cmn_Effect_2_00_00.sbnk.1.x64
@@ -17092,6 +17224,7 @@
   natives/STM/Sound/Wwise/Wp05_Cmn_Effect_2_00_00.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp05_Cmn_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp06_Cmn.sbnk.1.x64
+* natives/STM/Sound/Wwise/Wp06_CmnSub.sbnk.1.x64
   natives/STM/Sound/Wwise/Wp06_Cmn_2_00_00_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp06_Cmn_Effect.sbnk.1.x64
   natives/STM/Sound/Wwise/Wp06_Cmn_Effect_2_00_00.sbnk.1.x64
@@ -17110,6 +17243,7 @@
   natives/STM/Sound/Wwise/Wp08_Cmn_Effect_2_00_00.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp08_Cmn_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp09_Cmn.sbnk.1.x64
+* natives/STM/Sound/Wwise/Wp09_CmnSub.sbnk.1.x64
   natives/STM/Sound/Wwise/Wp09_Cmn_2_00_00.sbnk.1.x64
   natives/STM/Sound/Wwise/Wp09_Cmn_2_00_00_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/Wp09_Cmn_Effect.sbnk.1.x64
@@ -17219,6 +17353,7 @@
 * natives/STM/Sound/Wwise/it0100_0029_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0100_0033_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0100_0035_m.sbnk.1.x64
+  natives/STM/Sound/Wwise/it0100_0114_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0100_9000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0101_0001_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0101_0002_m.sbnk.1.x64
@@ -17277,6 +17412,7 @@
 * natives/STM/Sound/Wwise/it0300_0025_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0300_0028_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0300_0029_m.sbnk.1.x64
+  natives/STM/Sound/Wwise/it0300_0115_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0300_9000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0301_0000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0301_0002_m.sbnk.1.x64
@@ -17301,6 +17437,7 @@
 * natives/STM/Sound/Wwise/it0400_0022_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0400_0025_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0400_0026_m.sbnk.1.x64
+  natives/STM/Sound/Wwise/it0400_0112_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0400_9000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0401_0003_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0410_0000_m.sbnk.1.x64
@@ -17331,6 +17468,7 @@
 * natives/STM/Sound/Wwise/it0500_0024_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0500_0025_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0500_0027_m.sbnk.1.x64
+  natives/STM/Sound/Wwise/it0500_0114_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0500_9000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0501_0001_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0501_0002_m.sbnk.1.x64
@@ -17357,6 +17495,7 @@
 * natives/STM/Sound/Wwise/it0600_0017_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0600_0018_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0600_0019_m.sbnk.1.x64
+  natives/STM/Sound/Wwise/it0600_0113_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0600_9000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0601_0002_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0601_0004_m.sbnk.1.x64
@@ -17434,6 +17573,7 @@
 * natives/STM/Sound/Wwise/it0900_0021_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0900_0023_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0900_0025_m.sbnk.1.x64
+  natives/STM/Sound/Wwise/it0900_0114_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0900_9000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0901_0003_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it0910_0000_m.sbnk.1.x64
@@ -17462,6 +17602,7 @@
 * natives/STM/Sound/Wwise/it1000_0026_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it1000_0028_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it1000_0031_m.sbnk.1.x64
+  natives/STM/Sound/Wwise/it1000_0112_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it1000_9000_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it1001_0003_m.sbnk.1.x64
 * natives/STM/Sound/Wwise/it1003_0019_m.sbnk.1.x64
@@ -18073,6 +18214,10 @@
   natives/STM/gui/ui_texture/tex600000/tex_guidance/ogui0423_iml4.tex.241106027
 * natives/STM/gui/ui_texture/tex_font/iconfont_kb00_imlm4.tex.241106027
   natives/STM/mastermaterial/byteaddressbuffer/volumedecalbab.gpbf.3
+  natives/STM/streaming/Art/Library/MaterialLibrary/Textures/Capcom/Surface/02_Detail/CC_Detail_CreatureSkin_01/Detail_CreatureSkin_01_ALBD.tex.241106027
+  natives/STM/streaming/Art/Library/MaterialLibrary/Textures/Capcom/Surface/02_Detail/CC_Detail_CreatureSkin_01/Detail_CreatureSkin_01_NRRH.tex.241106027
+  natives/STM/streaming/Art/Library/MaterialLibrary/Textures/Megascans/Surface/02_Detail/rock_jagged_rmtlkfp0/MS_rmtlkfp_ALBD.tex.241106027
+  natives/STM/streaming/Art/Library/MaterialLibrary/Textures/Megascans/Surface/02_Detail/rock_jagged_rmtlkfp0/MS_rmtlkfp_NRRH.tex.241106027
   natives/STM/streaming/Art/Model/Character/ch00/607/0000/ch00_607_0000.mesh.241111606
   natives/STM/streaming/Art/Model/Character/ch00/CommonTextures/Paint/Paint_EXP_00_00_MSK4.tex.241106027
   natives/STM/streaming/Art/Model/Character/ch00/CommonTextures/Paint/Paint_EXP_00_01_MSK4.tex.241106027
@@ -18664,6 +18809,71 @@
   natives/STM/streaming/Art/Model/Character/ch90/027/0000/ch90_027_0000.mesh.241111606
   natives/STM/streaming/Art/Model/Character/ch90/027/0000/ch90_027_0001.mesh.241111606
   natives/STM/streaming/Art/Model/Character/ch91/167/0000/ch91_167_0000.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/it0100_0114_0.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_EMI.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_0_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_EMI.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it01/00/0114/textures/it0100_0114_1_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/it0300_0115_0.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/it0300_0115_1.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_EMI.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_VFX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_0_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it03/00/0115/textures/it0300_0115_1_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_ATOS.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it04/00/0112/textures/it0400_0112_0_flow_MSK3.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it05/00/0114/it0500_0114_0.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_EMI.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it05/00/0114/textures/it0500_0114_0_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/it0600_0113_0.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/it0600_0113_1.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/textures/it0600_0113_0_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/textures/it0600_0113_0_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/textures/it0600_0113_0_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it06/00/0113/textures/it0600_0113_1_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/it0900_0114_0.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/it0900_0114_1.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_ATOS.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_VFX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_0_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_ATOS.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_VFX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it09/00/0114/textures/it0900_0114_1_detail_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it10/00/0112/it1000_0112_0.mesh.241111606
+  natives/STM/streaming/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_ALBD.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_ATOS.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_BAM.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_FX_MSK4.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_NRRO.tex.241106027
+  natives/STM/streaming/Art/Model/Item/it10/00/0112/textures/it1000_0112_0_detail_MSK4.tex.241106027
   natives/STM/streaming/Art/Model/Item/it12/99/0011/it1299_0011_0.mesh.241111606
   natives/STM/streaming/Art/Model/Item/it12/99/0011/textures/it1299_0011_0_ALBD.tex.241106027
   natives/STM/streaming/Art/Model/Item/it12/99/0011/textures/it1299_0011_0_NRRO.tex.241106027
@@ -19575,6 +19785,7 @@
   reframework/autorun/ascendance/data/fashion.lua
   reframework/autorun/ascendance/data/seikret.lua
   reframework/autorun/ascendance/data/settings.lua
+  reframework/autorun/ascendance/data/weapons.lua
   reframework/autorun/ascendance/data/wp00.lua
   reframework/autorun/ascendance/data/wp01.lua
   reframework/autorun/ascendance/data/wp02.lua
@@ -19671,6 +19882,7 @@
   reframework/autorun/ascendance/fashion/list.lua
   reframework/autorun/ascendance/fashion/loaders.lua
   reframework/autorun/ascendance/fashion/styles.lua
+  reframework/autorun/ascendance/fashion/weapon.lua
   reframework/autorun/ascendance/fx.lua
   reframework/autorun/ascendance/gui/combo.lua
   reframework/autorun/ascendance/gui/guide.lua
