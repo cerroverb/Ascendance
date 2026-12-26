@@ -796,6 +796,7 @@ local function disable(closing)
     drop_quest()
     header_phase = nil
     clear_emblems(header)
+    clear_emblems(card)
 
     if visit then
         clear_emblems(visit)
